@@ -3,3 +3,4 @@
 1. delete git config
 2. Open site_config.php do the necessary changes
 3. Remove ads from **Element** bottom-ads.ctp, credentials.ctp, responsive-ads.ctp
+4. Remove https redirect code from **.htaccess**
